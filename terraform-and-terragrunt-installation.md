@@ -11,6 +11,19 @@ terraform -version
 source:
 * [https://developer.hashicorp.com/terraform/install](https://developer.hashicorp.com/terraform/install)
 
+## terragrunt
+
+```bash
+brew install terragrunt
+```
+```bash
+#version check
+terragrunt --version
+```
+
+source
+* [https://terragrunt.gruntwork.io/docs/getting-started/install/](https://terragrunt.gruntwork.io/docs/getting-started/install/)
+
 
 # ubuntu
 
@@ -27,3 +40,20 @@ terraform -version
 ```
 source:
 * [https://developer.hashicorp.com/terraform/install](https://developer.hashicorp.com/terraform/install)
+
+## terragrunt
+
+```bash
+wget -qO /tmp/terragrunt https://github.com/gruntwork-io/terragrunt/releases/download/v0.57.0/terragrunt_linux_amd64
+sudo chmod +x /tmp/terragrunt
+sudo mv /tmp/terragrunt /usr/local/bin/terragrunt
+```
+
+```bash
+version check
+terragrunt --version 
+```
+
+source
+* [https://terragrunt.gruntwork.io/docs/getting-started/supported-versions/](https://terragrunt.gruntwork.io/docs/getting-started/supported-versions/)
+* [@riimoonriimoon/terragrunt-installation-and-usage-guide](https://medium.com/@riimoonriimoon/terragrunt-installation-and-usage-guide-e28fa610cba5)
