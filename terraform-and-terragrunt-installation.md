@@ -1,3 +1,6 @@
+# Local development
+You need to install terraform and terragrunt on your machine for local development
+
 # macos
 ## terraform
 ```bash
